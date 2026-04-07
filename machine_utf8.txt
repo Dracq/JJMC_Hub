@@ -1,0 +1,33 @@
+﻿ERROR|COMPILE_TIME_ERROR|URI_DOES_NOT_EXIST|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|3|8|17|Target of URI doesn't exist: 'app_colors.dart'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|10|20|9|Undefined name 'AppColors'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|12|18|9|Undefined name 'AppColors'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|13|20|9|Undefined name 'AppColors'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|14|21|9|Undefined name 'AppColors'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|15|18|9|Undefined name 'AppColors'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|16|16|9|Undefined name 'AppColors'.
+ERROR|COMPILE_TIME_ERROR|INVALID_CONSTANT|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|20|26|9|Invalid constant value.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|20|26|9|Undefined name 'AppColors'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|26|28|9|Undefined name 'AppColors'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|41|20|9|Undefined name 'AppColors'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|43|18|9|Undefined name 'AppColors'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|44|20|9|Undefined name 'AppColors'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|45|21|9|Undefined name 'AppColors'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|46|18|9|Undefined name 'AppColors'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|47|16|9|Undefined name 'AppColors'.
+ERROR|COMPILE_TIME_ERROR|INVALID_CONSTANT|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|51|26|9|Invalid constant value.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|51|26|9|Undefined name 'AppColors'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|57|28|9|Undefined name 'AppColors'.
+ERROR|COMPILE_TIME_ERROR|EXTENDS_NON_CLASS|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\providers\\auth_provider.dart|36|30|13|Classes can only extend other classes.
+ERROR|COMPILE_TIME_ERROR|EXTRA_POSITIONAL_ARGUMENTS|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\providers\\auth_provider.dart|40|68|21|Too many positional arguments: 0 expected, but 1 found.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\providers\\auth_provider.dart|43|5|5|Undefined name 'state'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\providers\\auth_provider.dart|46|7|5|Undefined name 'state'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\providers\\auth_provider.dart|48|7|5|Undefined name 'state'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\providers\\auth_provider.dart|60|5|5|Undefined name 'state'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\providers\\auth_provider.dart|74|7|5|Undefined name 'state'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\providers\\auth_provider.dart|76|7|5|Undefined name 'state'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\providers\\auth_provider.dart|81|5|5|Undefined name 'state'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\providers\\auth_provider.dart|84|7|5|Undefined name 'state'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\providers\\auth_provider.dart|86|7|5|Undefined name 'state'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_FUNCTION|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\providers\\auth_provider.dart|91|32|21|The function 'StateNotifierProvider' isn't defined.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|14|9|10|'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\Users\\shubh\\Desktop\\JJMMC\\JJMMC_Hub\\lib\\core\\theme\\app_theme.dart|45|9|10|'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre.

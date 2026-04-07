@@ -1,0 +1,22 @@
+﻿Analyzing JJMMC_Hub...                                           
+
+warning - The value of the field '_name' isn't used - lib\features\emergency\screens\add_edit_emergency_screen.dart:13:10 - unused_field
+warning - The value of the field '_role' isn't used - lib\features\emergency\screens\add_edit_emergency_screen.dart:14:10 - unused_field
+warning - The value of the field '_phone' isn't used - lib\features\emergency\screens\add_edit_emergency_screen.dart:15:10 - unused_field
+   info - The type name 'LF_FilterNotifier' isn't an UpperCamelCase identifier - lib\features\lost_and_found\providers\lost_and_found_provider.dart:9:7 - camel_case_types
+   info - The type name 'MP_SearchQueryNotifier' isn't an UpperCamelCase identifier - lib\features\marketplace\providers\marketplace_provider.dart:9:7 - camel_case_types
+   info - The type name 'MP_CategoryNotifier' isn't an UpperCamelCase identifier - lib\features\marketplace\providers\marketplace_provider.dart:15:7 - camel_case_types
+   info - The type name 'MP_TypeNotifier' isn't an UpperCamelCase identifier - lib\features\marketplace\providers\marketplace_provider.dart:21:7 - camel_case_types
+   info - The type name 'MP_MaxPriceNotifier' isn't an UpperCamelCase identifier - lib\features\marketplace\providers\marketplace_provider.dart:27:7 - camel_case_types
+   info - The private field _imageFiles could be 'final' - lib\features\marketplace\screens\add_edit_marketplace_screen.dart:25:14 - prefer_final_fields
+warning - The value of the field '_title' isn't used - lib\features\marketplace\screens\add_edit_product_screen.dart:13:10 - unused_field
+warning - The value of the field '_description' isn't used - lib\features\marketplace\screens\add_edit_product_screen.dart:14:10 - unused_field
+warning - The value of the field '_price' isn't used - lib\features\marketplace\screens\add_edit_product_screen.dart:15:10 - unused_field
+   info - The type name 'RT_SearchQueryNotifier' isn't an UpperCamelCase identifier - lib\features\rentals\providers\rentals_provider.dart:9:7 - camel_case_types
+   info - The type name 'RT_MaxRentNotifier' isn't an UpperCamelCase identifier - lib\features\rentals\providers\rentals_provider.dart:15:7 - camel_case_types
+   info - The private field _imageFiles could be 'final' - lib\features\rentals\screens\add_edit_rental_screen.dart:24:14 - prefer_final_fields
+warning - Unused import: '../features/emergency/screens/emergency_list_screen.dart' - lib\screens\home_screen.dart:9:8 - unused_import
+warning - Unused import: '../services/database_service.dart' - lib\screens\profile_screen.dart:5:8 - unused_import
+  error - The named parameter 'settings' is required, but there's no corresponding argument - lib\services\notification_service.dart:16:32 - missing_required_argument
+  error - The named parameter 'initializationSettings' isn't defined - lib\services\notification_service.dart:17:7 - undefined_named_parameter
+
